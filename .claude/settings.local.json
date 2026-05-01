@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__playwright__browser_navigate",
+      "Bash(npm run *)",
+      "mcp__playwright__browser_snapshot",
+      "mcp__playwright__browser_type",
+      "mcp__playwright__browser_wait_for",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_tabs",
+      "mcp__playwright__browser_click",
+      "Bash(timeout 8)",
+      "Bash(Start-Sleep -Seconds 8)",
+      "Bash(Get-Content \"C:\\\\Users\\\\Owner\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-Owner-Desktop-Anthropic-Claude-Training-uigen\\\\5b9508f2-8717-4ab4-a914-bad4690b4253\\\\tasks\\\\b9u4qy0gy.output\")",
+      "Bash(taskkill *)",
+      "PowerShell(taskkill *)",
+      "Bash(git *)"
+    ]
+  }
+}
